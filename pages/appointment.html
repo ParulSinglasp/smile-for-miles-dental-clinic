@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Book Appointment - Smile For Miles</title>
+
+<link rel="stylesheet" href="../css/style.css">
+
+<style>
+
+.form-container{
+width:400px;
+margin:50px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+.form-container input,
+.form-container select{
+width:100%;
+padding:10px;
+margin:10px 0;
+}
+
+button{
+padding:10px;
+background:#0077b6;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<h1 class="logo">Smile For Miles</h1>
+
+<ul>
+
+<li><a href="../index.html">Home</a></li>
+<li><a href="about.html">About Us</a></li>
+<li><a href="treatments.html">Treatment Options</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+</nav>
+
+
+<div class="form-container">
+
+<h2>Book Appointment</h2>
+
+<form action="../backend/save_appointment.php" method="POST">
+
+<input type="text" name="name" placeholder="Patient Name" required>
+
+<input type="tel" name="phone" placeholder="Phone Number" required>
+
+<input type="email" name="email" placeholder="Email Address">
+
+<select name="treatment">
+
+<option>Dental Implant</option>
+<option>Crown</option>
+<option>Plaque Cleaning</option>
+<option>Root Canal</option>
+
+</select>
+
+<input type="date" name="appointment_date" required>
+
+<button type="submit">Book Appointment</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
